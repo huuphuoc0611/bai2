@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+           
+    console.log(hoistingTestVar); 
+    var hoistingTestVar = 10;
+    console.log(hoistingTestVar);
+    try {
+    console.log(hoistingTestLet);
+    } catch (error) {
+    console.log("Lỗi với let:", error.message);
+    }
+    let hoistingTestLet = 20;
+    console.log(hoistingTestLet); 
+    try {
+    console.log(hoistingTestConst);
+    } catch (error) {
+    console.log("Lỗi với const:", error.message);
+    }
+    const hoistingTestConst = 30;
+    console.log(hoistingTestConst);
+
+    </script>
+</body>
+</html>
